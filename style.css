@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    background: #141313;
+}
+
+.container {
+    width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background: blue;
+    color: rgb(12, 11, 11);
+    border: none;
+    cursor: pointer;
+}
+
+.post {
+    background: #b59f9f;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.delete {
+    background: red;
+    color: rgb(33, 29, 29);
+    border: none;
+    padding: 5px;
+    margin-top: 5px;
+}
